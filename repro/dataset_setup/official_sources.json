@@ -1,0 +1,26 @@
+{
+  "cosmic_dawn": {
+    "record_id": "17200992",
+    "url": "https://zenodo.org/records/17200992",
+    "doi": "10.5281/zenodo.17200992",
+    "title": "Galaxy Zoo: Cosmic Dawn -- morphological classifications for over 41,000 galaxies in the Euclid Deep Field North from the Hawaii Two-0 Cosmic Dawn survey",
+    "target_dir": "artifacts/downloads/gz_cosmic_dawn",
+    "required_files": [
+      "gzcd_volunteer_classifications_zoostyle.parquet",
+      "gzcd_metadata_with_tags.parquet",
+      "gzcd_subjectSet1_15745_pngs.zip",
+      "gzcd_subjectSet2_29997_jpgs.zip"
+    ]
+  },
+  "euclid_q1": {
+    "record_id": "15106473",
+    "url": "https://zenodo.org/records/15106473",
+    "doi": "10.5281/zenodo.15106473",
+    "title": "Euclid Quick Data Release (Q1): First visual morphology catalogue",
+    "target_dir": "artifacts/downloads/gz_euclid_q1",
+    "required_files": [
+      "morphology_catalogue.parquet",
+      "cutouts_jpg_gz_arcsinh_vis_y.tar"
+    ]
+  }
+}

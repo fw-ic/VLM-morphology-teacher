@@ -1,0 +1,32 @@
+# Canonical protocol for Table 4 in the KDD 2027 submission.
+paper_version: kdd27_submission_table4
+canonical_result: repro/results/table4_main_accuracy.csv
+tables:
+  table4_main:
+    surveys: [cosmic_dawn, euclid]
+    budgets: [512, 2048, 8192]
+    methods:
+      - No distil + random selection
+      - Finetune VLM + VLM selection
+      - Naive distill + VLM selection
+      - Ours + random selection
+      - Ours + VLM selection
+    student_run_seeds: [0, 1, 2]
+    finetune_vlm_runs: 1
+    distill_epochs: 3
+    finetune_target_updates: 200
+    finetune_epochs_by_budget:
+      512: 200
+      2048: 50
+      8192: 13
+    finetune_update_note: "B=8192 runs 208 optimizer steps because epochs are integral."
+    lambda_teacher_kl: 0
+    readout_beta: 0.3
+    testset: tree_balanced
+    backbones:
+      cosmic_dawn: zoobot_v1
+      euclid: zoobot_v2
+    finetune_mode: full
+selection_randomness:
+  run_seed: [0, 1, 2]
+  kmeanspp_generator_seed: 10000 + run_seed

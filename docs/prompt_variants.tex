@@ -1,0 +1,104 @@
+\documentclass[10pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[margin=0.65in]{geometry}
+\usepackage{xcolor}
+\usepackage[most]{tcolorbox}
+\usepackage{parskip}
+\setlength{\parindent}{0pt}
+
+\newcommand{\slot}[1]{\textnormal{\textless#1\textgreater}}
+\newtcolorbox{promptbox}[1]{
+    enhanced,
+    breakable,
+    colback=gray!3,
+    colframe=gray!50!black,
+    boxrule=0.6pt,
+    arc=6pt,
+    fonttitle=\bfseries,
+    title={#1},
+    left=8pt,right=8pt,top=6pt,bottom=6pt
+}
+
+\begin{document}
+\section*{Prompt Designs for Morphology VQA}
+
+This appendix shows the structure of each selectable inference prompt. Exact
+Galaxy Zoo question text, option labels, morphology cards, physical grounding,
+decision-tree history, and survey-specific context are generated from
+\texttt{src/morphology\_vqa\_teacher/prompts.py} and
+\texttt{prompt\_cards.py}; they are intentionally represented by placeholders
+here.
+
+\subsection*{V0: Basic (\texttt{v0\_baseline})}
+\begin{promptbox}{Prompt Design for Morphology VQA: V0 Basic}
+\slot{SYSTEM PROMPT} You are a galaxy morphology expert.\\
+Choose the best Galaxy Zoo answer using only visible morphology in the image.\\[0.4ex]
+\slot{OPTIONAL TREE HISTORY} \{Known previous Galaxy Zoo answers\}\\[0.4ex]
+\slot{USER PROMPT} Question: \{Galaxy Zoo question\}\\
+Options:\\
+A. \{answer label 1\}\\
+B. \{answer label 2\}\\
+C. \{answer label 3\}\\
+\ldots\\[0.4ex]
+Return only the single option letter, with no explanation.
+\end{promptbox}
+
+\subsection*{V1: Phenomenology (\texttt{v1\_pheno})}
+\begin{promptbox}{Prompt Design for Morphology VQA: V1 Phenomenology}
+\slot{SYSTEM PROMPT} You are a galaxy morphology expert.\\
+Choose the best Galaxy Zoo answer using only visible morphology in the image.\\[0.4ex]
+\slot{VISIBLE-MORPHOLOGY RULES} \{central-object, visible-evidence, and resolution rules\}\\[0.4ex]
+\slot{OPTIONAL TREE HISTORY} \{Known previous Galaxy Zoo answers\}\\[0.4ex]
+\slot{USER PROMPT} Question: \{Galaxy Zoo question\}\\
+Options:\\
+A. \{answer label 1\} --- \{visible-morphology card for answer 1\}\\
+B. \{answer label 2\} --- \{visible-morphology card for answer 2\}\\
+C. \{answer label 3\} --- \{visible-morphology card for answer 3\}\\
+\ldots\\[0.4ex]
+Return only the single option letter, with no explanation.
+\end{promptbox}
+
+\subsection*{V2: Phenomenology + Physics (\texttt{v2\_pheno\_phys})}
+\begin{promptbox}{Prompt Design for Morphology VQA: V2 Phenomenology + Physics}
+\slot{SYSTEM PROMPT} You are a galaxy morphology expert.\\
+Choose the best Galaxy Zoo answer using only visible morphology in the image.\\[0.4ex]
+\slot{VISIBLE-MORPHOLOGY RULES} \{central-object, visible-evidence, and resolution rules\}\\[0.4ex]
+\slot{OPTIONAL TREE HISTORY} \{Known previous Galaxy Zoo answers\}\\[0.4ex]
+\slot{USER PROMPT} Question: \{Galaxy Zoo question\}\\
+Options:\\
+A. \{answer label 1\} --- \{visible-morphology card\}; Physical grounding: \{physics card\}\\
+B. \{answer label 2\} --- \{visible-morphology card\}; Physical grounding: \{physics card\}\\
+C. \{answer label 3\} --- \{visible-morphology card\}; Physical grounding: \{physics card\}\\
+\ldots\\[0.4ex]
+Return only the single option letter, with no explanation.
+\end{promptbox}
+
+\subsection*{V3: Evidence First (\texttt{v3\_evidence})}
+\begin{promptbox}{Prompt Design for Morphology VQA: V3 Evidence First}
+\slot{SYSTEM PROMPT} \{V2 system prompt, rules, optional tree history, question, and option cards\}\\[0.4ex]
+\slot{USER PROMPT: EVIDENCE PASS} Before choosing, write concise visual evidence
+for each option letter. Use \emph{none} when an option has no visible support.
+Do not provide a final answer yet.\\[0.6ex]
+\slot{MODEL EVIDENCE} \{generated evidence for options A, B, C, \ldots\}\\[0.6ex]
+\slot{USER PROMPT: SCORING PASS} Considering the evidence, return only the
+single option letter.\\
+Final answer:
+\end{promptbox}
+
+\subsection*{V4: V2 + Survey Context (\texttt{v4\_context})}
+\begin{promptbox}{Prompt Design for Morphology VQA: V4 Survey Context}
+\slot{SYSTEM PROMPT} You are a galaxy morphology expert.\\
+Choose the best Galaxy Zoo answer using only visible morphology in the image.\\[0.4ex]
+\slot{VISIBLE-MORPHOLOGY RULES} \{central-object, visible-evidence, and resolution rules\}\\[0.4ex]
+\slot{SURVEY CONTEXT} \{Euclid or Cosmic Dawn imaging characteristics and artifact context\}\\[0.4ex]
+\slot{OPTIONAL TREE HISTORY} \{Known previous Galaxy Zoo answers\}\\[0.4ex]
+\slot{USER PROMPT} Question: \{Galaxy Zoo question\}\\
+Options:\\
+A. \{answer label 1\} --- \{visible-morphology card\}; Physical grounding: \{physics card\}\\
+B. \{answer label 2\} --- \{visible-morphology card\}; Physical grounding: \{physics card\}\\
+C. \{answer label 3\} --- \{visible-morphology card\}; Physical grounding: \{physics card\}\\
+\ldots\\[0.4ex]
+Return only the single option letter, with no explanation.
+\end{promptbox}
+
+\end{document}

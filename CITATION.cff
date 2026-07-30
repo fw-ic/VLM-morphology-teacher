@@ -1,0 +1,64 @@
+# This CITATION.cff powers GitHub's "Cite this repository" button.
+# NOTE(author): confirm venue/year/DOI once the paper is accepted.
+cff-version: 1.2.0
+message: "If you use this code or benchmark, please cite the paper below."
+title: "A General-Purpose VLM Can Teach an Astronomy Foundation Model to Better Recognize Galaxy Morphology"
+authors:
+  - family-names: Zhang
+    given-names: Dichang
+    affiliation: Stony Brook University
+  - family-names: Deng
+    given-names: Jiaqi
+    affiliation: University of Technology Sydney
+  - family-names: Shao
+    given-names: Yixuan
+    affiliation: Stony Brook University
+  - family-names: Liu
+    given-names: Yuanpeng
+    affiliation: Stony Brook University
+  - family-names: Cui
+    given-names: Jiali
+    affiliation: Futurewei Technologies
+  - family-names: Lao
+    given-names: Zhiqiang
+    affiliation: Futurewei Technologies
+  - family-names: Yu
+    given-names: Heather
+    affiliation: Futurewei Technologies
+  - family-names: Peng
+    given-names: Liang
+    affiliation: Futurewei Technologies
+  - family-names: Birrer
+    given-names: Simon
+    affiliation: Stony Brook University
+  - family-names: Samaras
+    given-names: Dimitris
+    affiliation: Stony Brook University
+repository-code: "https://github.com/fw-ic/VLM-morphology-teacher"
+license: MIT
+preferred-citation:
+  type: conference-paper
+  title: "A General-Purpose VLM Can Teach an Astronomy Foundation Model to Better Recognize Galaxy Morphology"
+  authors:
+    - family-names: Zhang
+      given-names: Dichang
+    - family-names: Deng
+      given-names: Jiaqi
+    - family-names: Shao
+      given-names: Yixuan
+    - family-names: Liu
+      given-names: Yuanpeng
+    - family-names: Cui
+      given-names: Jiali
+    - family-names: Lao
+      given-names: Zhiqiang
+    - family-names: Yu
+      given-names: Heather
+    - family-names: Peng
+      given-names: Liang
+    - family-names: Birrer
+      given-names: Simon
+    - family-names: Samaras
+      given-names: Dimitris
+  year: 2026
+  notes: "Under review."

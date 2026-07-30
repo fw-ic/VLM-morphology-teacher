@@ -1,0 +1,28 @@
+{
+  "description": "Small ID manifests for rebuilding paper train and tree-balanced test datasets from official Galaxy Zoo CD/Euclid data.",
+  "outputs": {
+    "euclid_q1_random_cdsize_ids": {
+      "path": "repro/dataset_setup/ids/euclid_q1_random_cdsize_20260609_ids.csv",
+      "rows": 45226,
+      "sha256": "19f207d66d4ec272cab598680992c024f92194b3ae639a5182a7a6a08b808f5c",
+      "size_bytes": 1481376
+    },
+    "finetune_train_ids": {
+      "path": "repro/dataset_setup/ids/finetune_train_ids_20260624.csv",
+      "rows": 8192,
+      "sha256": "2501f2b80719c0cae7f86c6aef692cbe21d9b0a53636c1da18ee708712c81bf5",
+      "size_bytes": 370121
+    },
+    "treebal_testset_ids": {
+      "path": "repro/dataset_setup/ids/treebal_testset_ids_20260701.csv",
+      "rows": 2234,
+      "sha256": "3f310e931d885db1b0c424df813a1ae823a2b73ee8bb4545c3bc259afeb2d078",
+      "size_bytes": 62425
+    }
+  },
+  "sources": {
+    "euclid_cdsize_parquet": "artifacts/processed/vqa_zero_shot/euclid_q1_random_cdsize_20260609.parquet",
+    "train_root": "artifacts/processed/qwen_finetune_ablation_20260624",
+    "treebal_parquet": "artifacts/processed/vqa_zero_shot/cd_euclid_tree_balanced_t64_max2048.parquet"
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "brier": 0.11560283472597618,
+  "brier_by_dataset": {
+    "cosmic_dawn": 0.14214737716287298,
+    "euclid": 0.08915358927563487
+  },
+  "confidence_probe": false,
+  "cross_entropy": 1.4461894573967744,
+  "cross_entropy_by_dataset": {
+    "cosmic_dawn": 1.509658212330517,
+    "euclid": 1.3829485602646865
+  },
+  "dataset": "all",
+  "evidence_max_new_tokens": 192,
+  "input": "artifacts/processed/vqa_zero_shot/cd_euclid_tree_balanced_t64_max2048.parquet",
+  "js_divergence": 0.14568226828326852,
+  "js_divergence_by_dataset": {
+    "cosmic_dawn": 0.1746995922984267,
+    "euclid": 0.11676911873422223
+  },
+  "model": "qwen35_35b_a3b_bnb4bit",
+  "model_config": "configs/model_qwen35_35b_a3b_bnb4bit.yaml",
+  "model_entropy": 0.6022822831992057,
+  "model_entropy_by_dataset": {
+    "cosmic_dawn": 0.6053574324208432,
+    "euclid": 0.5992181740041473
+  },
+  "model_entropy_normalized": 0.5400439357888135,
+  "model_entropy_normalized_by_dataset": {
+    "cosmic_dawn": 0.5598962521752142,
+    "euclid": 0.5202628907732516
+  },
+  "model_top1_margin": 0.5563421255056475,
+  "model_top1_margin_by_dataset": {
+    "cosmic_dawn": 0.549026534285267,
+    "euclid": 0.5636314531805244
+  },
+  "model_top1_prob": 0.7401801771498586,
+  "model_top1_prob_by_dataset": {
+    "cosmic_dawn": 0.7390369355463349,
+    "euclid": 0.7413193144264766
+  },
+  "num_samples": 2234,
+  "num_shards": 1,
+  "num_traces": 12234,
+  "parse_failure_rate": 0.0,
+  "path_accuracy": 0.08952551477170993,
+  "path_accuracy_ci95": [
+    0.07838036264427406,
+    0.10207990062813488
+  ],
+  "prompt_context_base": "v3_evidence",
+  "prompt_mode": "oracle_history",
+  "prompt_variant": "v0_baseline",
+  "question_accuracy": 0.5348209906817067,
+  "question_accuracy_by_dataset_task": {
+    "cosmic_dawn": {
+      "artifact": {
+        "accuracy": 0.5094339622641509,
+        "n": 106
+      },
+      "bar": {
+        "accuracy": 0.5590200445434298,
+        "n": 449
+      },
+      "bulge-size": {
+        "accuracy": 0.30734966592427615,
+        "n": 449
+      },
+      "clumps": {
+        "accuracy": 0.5548302872062664,
+        "n": 766
+      },
+      "disk-edge-on": {
+        "accuracy": 0.6609375,
+        "n": 640
+      },
+      "edge-on-bulge": {
+        "accuracy": 0.33507853403141363,
+        "n": 191
+      },
+      "has-spiral-arms": {
+        "accuracy": 0.5055679287305123,
+        "n": 449
+      },
+      "how-rounded": {
+        "accuracy": 0.4739583333333333,
+        "n": 192
+      },
+      "merging": {
+        "accuracy": 0.6586538461538461,
+        "n": 832
+      },
+      "problem": {
+        "accuracy": 0.4444444444444444,
+        "n": 234
+      },
+      "smooth-or-featured": {
+        "accuracy": 0.4521575984990619,
+        "n": 1066
+      },
+      "spiral-arm-count": {
+        "accuracy": 0.17486338797814208,
+        "n": 366
+      },
+      "spiral-winding": {
+        "accuracy": 0.3743169398907104,
+        "n": 366
+      }
+    },
+    "euclid": {
+      "artifact": {
+        "accuracy": 0.24519230769230768,
+        "n": 208
+      },
+      "bar": {
+        "accuracy": 0.578125,
+        "n": 448
+      },
+      "bulge-size": {
+        "accuracy": 0.4888392857142857,
+        "n": 448
+      },
+      "clumps": {
+        "accuracy": 0.5736607142857143,
+        "n": 448
+      },
+      "disk-edge-on": {
+        "accuracy": 0.85,
+        "n": 640
+      },
+      "edge-on-bulge": {
+        "accuracy": 0.3333333333333333,
+        "n": 192
+      },
+      "has-spiral-arms": {
+        "accuracy": 0.796875,
+        "n": 448
+      },
+      "how-rounded": {
+        "accuracy": 0.625,
+        "n": 192
+      },
+      "merging": {
+        "accuracy": 0.7439903846153846,
+        "n": 832
+      },
+      "problem": {
+        "accuracy": 0.40773809523809523,
+        "n": 336
+      },
+      "smooth-or-featured": {
+        "accuracy": 0.6138698630136986,
+        "n": 1168
+      },
+      "spiral-arm-count": {
+        "accuracy": 0.16666666666666666,
+        "n": 384
+      },
+      "spiral-winding": {
+        "accuracy": 0.3307291666666667,
+        "n": 384
+      }
+    }
+  },
+  "question_accuracy_ci95": [
+    0.5259729498060954,
+    0.5436471709371671
+  ],
+  "run_name": "qwen35med_treebal_v0_qwen35_35b_a3b_bnb4bit_treebal_t64_all_oracle_history",
+  "suite_name": "qwen35med_treebal_v0",
+  "testset": "treebal_t64",
+  "truth_probability_of_pred": 0.49515653329966114,
+  "truth_probability_of_pred_by_dataset": {
+    "cosmic_dawn": 0.46941267800040815,
+    "euclid": 0.5208079661418997
+  }
+}

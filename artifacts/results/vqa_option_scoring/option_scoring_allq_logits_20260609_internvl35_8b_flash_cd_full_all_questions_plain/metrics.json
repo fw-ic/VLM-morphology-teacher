@@ -1,0 +1,130 @@
+{
+  "active_aware": true,
+  "brier": 0.13472834999387645,
+  "brier_by_dataset": {
+    "cosmic_dawn": 0.13472834999387645
+  },
+  "confidence_probe": false,
+  "cross_entropy": 1.265795289107579,
+  "cross_entropy_by_dataset": {
+    "cosmic_dawn": 1.265795289107579
+  },
+  "dataset": "all",
+  "gpus": [
+    "0",
+    "0",
+    "2",
+    "2",
+    "3",
+    "3",
+    "4",
+    "4",
+    "5",
+    "5",
+    "6",
+    "6"
+  ],
+  "input": "artifacts/processed/vqa_zero_shot/cd_full_20260606.parquet",
+  "js_divergence": 0.18648644570671466,
+  "js_divergence_by_dataset": {
+    "cosmic_dawn": 0.18648644570671466
+  },
+  "model": "internvl35_8b_flash",
+  "model_config": "configs/model_internvl35_8b_flash.yaml",
+  "model_entropy": 0.7126823278460248,
+  "model_entropy_by_dataset": {
+    "cosmic_dawn": 0.7126823278460248
+  },
+  "model_entropy_normalized": 0.6043488213194499,
+  "model_entropy_normalized_by_dataset": {
+    "cosmic_dawn": 0.6043488213194499
+  },
+  "model_top1_margin": 0.5232126434230915,
+  "model_top1_margin_by_dataset": {
+    "cosmic_dawn": 0.5232126434230915
+  },
+  "model_top1_prob": 0.7178216302786697,
+  "model_top1_prob_by_dataset": {
+    "cosmic_dawn": 0.7178216302786697
+  },
+  "num_samples": 45226,
+  "num_shards": 40,
+  "num_traces": 587938,
+  "parse_failure_rate": 0.0,
+  "path_accuracy": 0.13399372042630345,
+  "path_accuracy_ci95": [
+    0.13088531252925734,
+    0.13716429958045545
+  ],
+  "prompt_mode": "all_questions_plain",
+  "question_accuracy": 0.5878644646924829,
+  "question_accuracy_by_dataset_task": {
+    "cosmic_dawn": {
+      "artifact": {
+        "accuracy": 0.29979722352207144,
+        "n": 6411
+      },
+      "bar": {
+        "accuracy": 0.7738426109743508,
+        "n": 25186
+      },
+      "bulge-size": {
+        "accuracy": 0.22711029937266736,
+        "n": 25186
+      },
+      "clumps": {
+        "accuracy": 0.6643821391484943,
+        "n": 28890
+      },
+      "disk-edge-on": {
+        "accuracy": 0.7428007753011214,
+        "n": 28892
+      },
+      "edge-on-bulge": {
+        "accuracy": 0.5996476948308328,
+        "n": 16463
+      },
+      "has-spiral-arms": {
+        "accuracy": 0.7003096958627809,
+        "n": 25186
+      },
+      "how-rounded": {
+        "accuracy": 0.5263914561511605,
+        "n": 43821
+      },
+      "merging": {
+        "accuracy": 0.880370928897792,
+        "n": 44429
+      },
+      "problem": {
+        "accuracy": 0.17649273803119958,
+        "n": 37180
+      },
+      "smooth-or-featured": {
+        "accuracy": 0.7891257241409808,
+        "n": 45226
+      },
+      "spiral-arm-count": {
+        "accuracy": 0.36514591039868477,
+        "n": 12165
+      },
+      "spiral-winding": {
+        "accuracy": 0.18799835593916975,
+        "n": 12165
+      }
+    }
+  },
+  "question_accuracy_ci95": [
+    0.5862356056943174,
+    0.5894914015720205
+  ],
+  "run_name": "option_scoring_allq_logits_20260609_internvl35_8b_flash_cd_full_all_questions_plain",
+  "slot_min_free_mb": 30000,
+  "stage": "intern_cd",
+  "suite_name": "option_scoring_allq_logits_20260609",
+  "testset": "cd_full",
+  "truth_probability_of_pred": 0.320213937790848,
+  "truth_probability_of_pred_by_dataset": {
+    "cosmic_dawn": 0.320213937790848
+  }
+}

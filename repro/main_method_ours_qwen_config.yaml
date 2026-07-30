@@ -1,0 +1,41 @@
+# Public release config for reproducing the full proposed method only.
+method_id: ours_qwen
+method_label: Ours + Qwen selection
+teacher: qwen
+selection: tree_margin
+reachability: true
+side_network: true
+
+surveys:
+  cosmic_dawn:
+    backbone: zoobot_v1
+  euclid:
+    backbone: zoobot_v2
+
+budgets: [512, 2048, 8192]
+seeds: [0, 1, 2]
+testset: tree_balanced
+readout_betas: [0.3]
+distill_epochs: 3
+finetune_epochs_by_budget:
+  512: 200
+  2048: 50
+  8192: 13
+
+training:
+  batch_size: 512
+  eval_batch_size: 512
+  workers: 8
+  lr: 0.0001
+  side_network_bottleneck: 128
+  side_network_scale: 1.0
+  unfreeze_backbone_for_finetune: true
+
+paths:
+  qwen_logits:
+    cosmic_dawn: artifacts/results/vqa_option_scoring/option_scoring_allq_logits_20260609_qwen35_9b_cd_full_all_questions_plain/samples.parquet
+    euclid: artifacts/results/vqa_option_scoring/option_scoring_allq_logits_20260609_qwen35_9b_euclid_q1_random_cdsize_all_questions_plain/samples.parquet
+  testset: artifacts/processed/vqa_zero_shot/cd_euclid_tree_balanced_t64_max2048.parquet
+  optional_prebuilt_store: artifacts/results/morphology_vqa_teacher/store
+  optional_tensor_cache: local_caches/tensor_cache_local
+  output_root: outputs/main_method

@@ -1,0 +1,22 @@
+repo_root: .
+paper_version: kdd27_submission_table4
+qwen_logits:
+  cosmic_dawn: artifacts/results/vqa_option_scoring/option_scoring_allq_logits_20260609_qwen35_9b_cd_full_all_questions_plain
+  euclid: artifacts/results/vqa_option_scoring/option_scoring_allq_logits_20260609_qwen35_9b_euclid_q1_random_cdsize_all_questions_plain
+testsets:
+  tree_balanced: artifacts/processed/vqa_zero_shot/cd_euclid_tree_balanced_t64_max2048.parquet
+  tree_balanced_sampling_report: artifacts/processed/vqa_zero_shot/cd_euclid_tree_balanced_t64_max2048.sampling_report.json
+optional_prebuilt_store:
+  cosmic_dawn: artifacts/results/morphology_vqa_teacher/store/cosmic_dawn.npz
+  euclid: artifacts/results/morphology_vqa_teacher/store/euclid.npz
+  cosmic_dawn_hard: artifacts/results/morphology_vqa_teacher/store/cosmic_dawn.hard.parquet
+  euclid_hard: artifacts/results/morphology_vqa_teacher/store/euclid.hard.parquet
+image_input:
+  required_format: flat directory containing <object_id>.jpg or <object_id>.png
+  runtime_argument: scripts/train_main_method.py --image-dir /path/to/flat_images --method ours_qwen --survey euclid --budget 2048
+canonical_result:
+  table4_main_accuracy: repro/results/table4_main_accuracy.csv
+selection_ids:
+  qwen: repro/results/distill_reachability_20260704/selected_ids/qwen_selected_ids.csv
+  random: repro/results/distill_reachability_20260704/selected_ids/random_selected_ids.csv
+  summary: repro/results/distill_reachability_20260704/selected_ids/selected_ids_summary.csv

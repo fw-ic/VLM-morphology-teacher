@@ -1,0 +1,124 @@
+{
+  "active_aware": true,
+  "brier": 0.18161070626977213,
+  "brier_by_dataset": {
+    "cosmic_dawn": 0.18161070626977213
+  },
+  "confidence_probe": false,
+  "cross_entropy": 1.3374518383456668,
+  "cross_entropy_by_dataset": {
+    "cosmic_dawn": 1.3374518383456668
+  },
+  "dataset": "all",
+  "gpus": [
+    "1",
+    "1",
+    "4",
+    "4",
+    "5",
+    "5"
+  ],
+  "input": "artifacts/processed/vqa_zero_shot/cd_full_20260606.parquet",
+  "js_divergence": 0.23107841551431152,
+  "js_divergence_by_dataset": {
+    "cosmic_dawn": 0.23107841551431152
+  },
+  "model": "llama32_11b_vision",
+  "model_config": "configs/model_llama32_11b_vision.yaml",
+  "model_entropy": 0.9180664253665625,
+  "model_entropy_by_dataset": {
+    "cosmic_dawn": 0.9180664253665625
+  },
+  "model_entropy_normalized": 0.7661306223799759,
+  "model_entropy_normalized_by_dataset": {
+    "cosmic_dawn": 0.7661306223799759
+  },
+  "model_top1_margin": 0.35912650165196147,
+  "model_top1_margin_by_dataset": {
+    "cosmic_dawn": 0.35912650165196147
+  },
+  "model_top1_prob": 0.6023565557586558,
+  "model_top1_prob_by_dataset": {
+    "cosmic_dawn": 0.6023565557586558
+  },
+  "num_samples": 45226,
+  "num_shards": 40,
+  "num_traces": 587938,
+  "parse_failure_rate": 0.0,
+  "path_accuracy": 0.020519170388714456,
+  "path_accuracy_ci95": [
+    0.019252747052840465,
+    0.021867040212254826
+  ],
+  "prompt_mode": "all_questions_plain",
+  "question_accuracy": 0.4036987471526196,
+  "question_accuracy_by_dataset_task": {
+    "cosmic_dawn": {
+      "artifact": {
+        "accuracy": 0.04897831851505225,
+        "n": 6411
+      },
+      "bar": {
+        "accuracy": 0.7605812753116811,
+        "n": 25186
+      },
+      "bulge-size": {
+        "accuracy": 0.08742952433891844,
+        "n": 25186
+      },
+      "clumps": {
+        "accuracy": 0.33894080996884735,
+        "n": 28890
+      },
+      "disk-edge-on": {
+        "accuracy": 0.3264571507683788,
+        "n": 28892
+      },
+      "edge-on-bulge": {
+        "accuracy": 0.27813885683046835,
+        "n": 16463
+      },
+      "has-spiral-arms": {
+        "accuracy": 0.605256888747717,
+        "n": 25186
+      },
+      "how-rounded": {
+        "accuracy": 0.6040026471326533,
+        "n": 43821
+      },
+      "merging": {
+        "accuracy": 0.2948749690517455,
+        "n": 44429
+      },
+      "problem": {
+        "accuracy": 0.02584722969338354,
+        "n": 37180
+      },
+      "smooth-or-featured": {
+        "accuracy": 0.7775394684473533,
+        "n": 45226
+      },
+      "spiral-arm-count": {
+        "accuracy": 0.20378133990957664,
+        "n": 12165
+      },
+      "spiral-winding": {
+        "accuracy": 0.2372379778051788,
+        "n": 12165
+      }
+    }
+  },
+  "question_accuracy_ci95": [
+    0.4020771308352771,
+    0.40532247015134504
+  ],
+  "run_name": "option_scoring_allq_logits_20260609_llama32_11b_vision_cd_full_all_questions_plain",
+  "slot_min_free_mb": 35000,
+  "stage": "llama_cd",
+  "suite_name": "option_scoring_allq_logits_20260609",
+  "testset": "cd_full",
+  "truth_probability_of_pred": 0.2226511817525731,
+  "truth_probability_of_pred_by_dataset": {
+    "cosmic_dawn": 0.2226511817525731
+  }
+}
