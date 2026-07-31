@@ -1,3 +1,34 @@
+<!--
+=============================================================================
+
+
+Copyright (c) 2026 Futurewei Technologies, Inc.
+
+All rights reserved.
+Licensed under the MIT License (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+https://opensource.org/licenses/MIT
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A 
+PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT 
+HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION 
+OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE 
+SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+=============================================================================
+-->
+
 <div align="center">
 
 # A General-Purpose VLM Can Teach an Astronomy Foundation Model to Better Recognize Galaxy Morphology
@@ -156,8 +187,10 @@ python scripts/build_qwen_stores.py --surveys cosmic_dawn,euclid
 
 Full details, exact record contents, and the expected file layout are in
 [`repro/dataset_setup/README.md`](repro/dataset_setup/README.md). Teacher and benchmark
-logits are not included in this branch and will be released after Futurewei internal review.
-Until then, produce them locally with the inference command in [Evaluation](#evaluation).
+logits are published as a downloadable archive on the repository's [Releases](../../releases)
+page (`logits-v1.0.tar.gz`); unpack it at the repository root so the files land under
+`artifacts/`. They can also be produced locally with the inference command in
+[Evaluation](#evaluation).
 To use your own images instead, see
 [Use it on your own survey](#use-it-on-your-own-survey).
 The store-building step writes
@@ -229,10 +262,10 @@ selections are retained under
 Per-seed metric ledgers and obsolete pre-Table-4 summaries are intentionally not distributed.
 
 **Logit availability.** The proposed method consumes frozen Qwen3.5-VL-9B
-option-scoring logits. Teacher and benchmark logits are not included in this branch
-and will be released after Futurewei internal review. Trained student checkpoints and model
-weights are also not included. Until the logits are released, they can be produced
-locally with `scripts/run_qwen_inference.py`.
+option-scoring logits. Teacher and benchmark logits ship as `logits-v1.0.tar.gz` on the
+[Releases](../../releases) page; unpack the archive at the repository root. Trained student
+checkpoints and model weights are not included. The logits can also be regenerated locally
+with `scripts/run_qwen_inference.py`.
 
 The two derived inputs the training loop needs are rebuilt locally:
 
