@@ -187,9 +187,8 @@ python scripts/build_qwen_stores.py --surveys cosmic_dawn,euclid
 
 Full details, exact record contents, and the expected file layout are in
 [`repro/dataset_setup/README.md`](repro/dataset_setup/README.md). Teacher and benchmark
-logits are published as a downloadable archive on the repository's [Releases](../../releases)
-page (`logits-v1.0.tar.gz`); unpack it at the repository root so the files land under
-`artifacts/`. They can also be produced locally with the inference command in
+logits are not included in this release and will be published after internal review.
+Until then, they can be produced locally with the inference command in
 [Evaluation](#evaluation).
 To use your own images instead, see
 [Use it on your own survey](#use-it-on-your-own-survey).
@@ -262,10 +261,9 @@ selections are retained under
 Per-seed metric ledgers and obsolete pre-Table-4 summaries are intentionally not distributed.
 
 **Logit availability.** The proposed method consumes frozen Qwen3.5-VL-9B
-option-scoring logits. Teacher and benchmark logits ship as `logits-v1.0.tar.gz` on the
-[Releases](../../releases) page; unpack the archive at the repository root. Trained student
-checkpoints and model weights are not included. The logits can also be regenerated locally
-with `scripts/run_qwen_inference.py`.
+option-scoring logits. Teacher and benchmark logits are not included in this release and
+will be published after internal review. Trained student checkpoints and model weights are
+not included. The logits can be produced locally with `scripts/run_qwen_inference.py`.
 
 The two derived inputs the training loop needs are rebuilt locally:
 

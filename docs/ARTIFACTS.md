@@ -37,8 +37,8 @@ with the seeds and exact selected IDs needed to audit it.
 ## What is (and isn't) distributed
 
 This release ships code, configurations, aggregate metrics, seeds, and exact selected
-IDs. Teacher and benchmark logits ship as `logits-v1.0.tar.gz` on the repository's Releases
-page; unpack at the repository root. Trained student checkpoints and model weights are not included.
+IDs. Teacher and benchmark logits are not included in this release and will be published after
+internal review. Trained student checkpoints and model weights are not included.
 Derived inputs (the teacher `store/*.npz`, the flat image cache) are rebuilt locally.
 
 | Tier | What | Where |
