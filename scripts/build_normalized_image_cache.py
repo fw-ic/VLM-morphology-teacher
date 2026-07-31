@@ -74,7 +74,7 @@ def build_one(survey: str, image_dir: Path, out_dir: Path, dtype: str, overwrite
     store_file = resolve_store_path(survey)
     if not store_file.exists():
         raise FileNotFoundError(store_file)
-    with np.load(store_file, allow_pickle=True) as z:
+    with np.load(store_file, allow_pickle=False) as z:
         object_id = z["object_id"].astype(str)
 
     out_dir.mkdir(parents=True, exist_ok=True)
